@@ -91,3 +91,33 @@ button {
     padding: 10px;
     border: none;
 }
+.panier-info {
+    margin: 40px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.panier-info h2 {
+    margin-bottom: 15px;
+}
+
+.panier-info p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#vider-panier {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#vider-panier:hover {
+    background-color: darkred;
+}
